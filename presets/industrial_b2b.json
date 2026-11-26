@@ -1,0 +1,68 @@
+{
+  "id": "industrial_b2b",
+  "name": "B2B Manufacturing & Industrial Supply",
+  "description": "Starter preset for B2B industrial suppliers, packaging providers, and logistics teams.",
+  "default_location": {
+    "label": "Chicago, IL",
+    "lat": 41.8781,
+    "lng": -87.6298,
+    "radius_km": 12.0
+  },
+  "zones": [
+    {
+      "name": "Chicago, IL",
+      "lat": 41.8781,
+      "lng": -87.6298,
+      "radius_km": 12.0
+    },
+    {
+      "name": "Houston, TX",
+      "lat": 29.7604,
+      "lng": -95.3698,
+      "radius_km": 12.0
+    },
+    {
+      "name": "Frankfurt, Germany",
+      "lat": 50.1109,
+      "lng": 8.6821,
+      "radius_km": 10.0
+    },
+    {
+      "name": "Manchester, UK",
+      "lat": 53.4808,
+      "lng": -2.2426,
+      "radius_km": 10.0
+    }
+  ],
+  "keywords": [
+    "Custom Packaging Manufacturer",
+    "Precision Machining & CNC",
+    "Commercial Printing Services",
+    "Contract Electronics Assembly",
+    "Food & Beverage Co-Packer",
+    "Industrial Automation Integrator"
+  ],
+  "domain_terms": [
+    "CNC Machining",
+    "Custom Packaging",
+    "Corrugated Boxes",
+    "Injection Molding",
+    "Sheet Metal Fabrication",
+    "Supply Chain",
+    "OEM Manufacturing",
+    "Private Label",
+    "ISO 9001",
+    "ISO 13485",
+    "CE Certified",
+    "FDA Registered"
+  ],
+  "offer_template": {
+    "company_name": "NorthStar Industrial",
+    "sender_name": "Jordan Lee",
+    "sender_role": "Account Executive",
+    "product_name": "Custom Industrial Packaging & Supply Chain Fulfillment",
+    "value_proposition": "We help regional manufacturers cut packaging lead times and reduce unit costs by 15% with on-demand inventory and local warehousing.",
+    "call_to_action": "Would you be open to receiving a sample kit or comparing a quick quote on your next production run?",
+    "tone": "Concise, direct, peer-to-peer B2B"
+  }
+}

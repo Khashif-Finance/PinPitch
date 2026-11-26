@@ -1,0 +1,55 @@
+{
+  "id": "local_smb_global",
+  "name": "Global Local Services & Agencies",
+  "description": "General-purpose starter preset for pitching B2B software or services to local businesses worldwide.",
+  "default_location": {
+    "label": "Austin, TX",
+    "lat": 30.2672,
+    "lng": -97.7431,
+    "radius_km": 10.0
+  },
+  "zones": [
+    {
+      "name": "Austin, TX",
+      "lat": 30.2672,
+      "lng": -97.7431,
+      "radius_km": 10.0
+    },
+    {
+      "name": "London, UK",
+      "lat": 51.5072,
+      "lng": -0.1276,
+      "radius_km": 8.0
+    },
+    {
+      "name": "Berlin, Germany",
+      "lat": 52.52,
+      "lng": 13.405,
+      "radius_km": 8.0
+    },
+    {
+      "name": "Dubai, UAE",
+      "lat": 25.2048,
+      "lng": 55.2708,
+      "radius_km": 12.0
+    }
+  ],
+  "keywords": [
+    "Dental Clinic",
+    "Architecture Studio",
+    "Specialty Coffee Roaster",
+    "Digital Marketing Agency",
+    "Boutique Hotel",
+    "Industrial Logistics"
+  ],
+  "domain_terms": [],
+  "offer_template": {
+    "company_name": "Acme Studio",
+    "sender_name": "Alex Rivera",
+    "sender_role": "Founder",
+    "product_name": "High-Conversion Websites & Automated Booking Systems",
+    "value_proposition": "We help established local businesses turn existing search traffic into booked consultations with faster websites and streamlined inquiry flows.",
+    "call_to_action": "Open to a quick 2-minute Loom teardown of your current site?",
+    "tone": "Warm, concise, peer-to-peer B2B"
+  }
+}
